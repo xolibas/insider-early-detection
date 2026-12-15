@@ -194,8 +194,6 @@ def cmd_main(out):
              for k in R[0]["variants"][n] if k not in ("lead_times", "curve") and R[0]["variants"][n][k] is not None} for n in ORDER}
     json.dump(dict(seeds=[r["seed"] for r in R], gate=dict(normal=pm([r['gate']['normal'] for r in R], 2),
               insider=pm([r['gate']['insider'] for r in R], 2)), variants=M), open(out / "metrics.json", "w"), indent=1)
-    json.dump({r["seed"]: {n: {k: v for k, v in r["variants"][n].items() if k != "curve"} for n in ORDER} for r in R},
-              open(out / "per_seed_summary.json", "w"))
     print(txt)
 
 
