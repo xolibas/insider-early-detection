@@ -1,0 +1,93 @@
+Output directory: /Users/xolibas/Projects/PhD/insider-early-detection/results
+Python 3.15.3, PyTorch 2.15.0
+Loaded 10 finished main seeds
+
+============================================================
+RUNNING ROBUSTNESS TESTS (Block B)
+============================================================
+
+Running signal_s=0.5...
+  signal_s=0.5: Proposed=11.7%, time=263.4s
+
+Running signal_s=0.25...
+  signal_s=0.25: Proposed=19.2%, time=263.9s
+
+Running signal_s=0.0...
+  signal_s=0.0: Proposed=13.3%, time=264.8s
+
+Running noise=5%...
+  noise=5%: Proposed=23.3%, time=270.0s
+
+Running noise=10%...
+  noise=10%: Proposed=25.0%, time=2181.1s
+
+Running stealth=0.5...
+  stealth=0.5: Proposed=26.7%, time=1079.6s
+
+Running insiders=48...
+  insiders=48: Proposed=53.3%, time=2151.6s
+
+Computing statistics...
+Saved /Users/xolibas/Projects/PhD/insider-early-detection/results/metrics.json
+Saved /Users/xolibas/Projects/PhD/insider-early-detection/results/metrics_per_seed.json
+Saved table2.csv, fig3.png, fig_baselines.png
+Saved fig_robustness.png
+Saved /Users/xolibas/Projects/PhD/insider-early-detection/results/REPORT.md
+
+============================================================
+FINAL RESULTS SUMMARY
+============================================================
+
+DLP rule:
+  Detection rate: 92.5 +/- 8.7%
+  Early detection: 0.0 +/- 0.0%
+  Median lead time: 0.0 days
+  User-level FPR (eval half): 0.9 +/- 0.6%
+
+Daily anomaly score:
+  Detection rate: 10.8 +/- 9.2%
+  Early detection: 0.8 +/- 2.5%
+  Median lead time: 0.0 days
+  User-level FPR (eval half): 5.3 +/- 2.5%
+
+Rule-based automaton:
+  Detection rate: 14.2 +/- 11.8%
+  Early detection: 0.0 +/- 0.0%
+  Median lead time: 0.0 days
+  User-level FPR (eval half): 5.5 +/- 2.3%
+
+GRU, behavior only:
+  Detection rate: 43.3 +/- 16.6%
+  Early detection: 39.2 +/- 14.9%
+  Median lead time: 2.0 days
+  User-level FPR (eval half): 9.5 +/- 3.1%
+
+Proposed system:
+  Detection rate: 46.7 +/- 28.7%
+  Early detection: 30.8 +/- 20.8%
+  Median lead time: 2.0 days
+  User-level FPR (eval half): 7.2 +/- 3.2%
+
+Resource-state rule:
+  Detection rate: 5.0 +/- 8.5%
+  Early detection: 5.0 +/- 8.5%
+  Median lead time: 1.5 days
+  User-level FPR (eval half): 5.3 +/- 1.7%
+
+Isolation Forest:
+  Detection rate: 8.3 +/- 8.3%
+  Early detection: 1.7 +/- 3.3%
+  Median lead time: 0.0 days
+  User-level FPR (eval half): 6.3 +/- 2.4%
+
+Logistic Regression:
+  Detection rate: 57.5 +/- 20.9%
+  Early detection: 37.5 +/- 13.0%
+  Median lead time: 1.0 days
+  User-level FPR (eval half): 4.3 +/- 2.3%
+
+LSTM:
+  Detection rate: 47.5 +/- 24.2%
+  Early detection: 40.8 +/- 21.2%
+  Median lead time: 3.0 days
+  User-level FPR (eval half): 7.6 +/- 3.2%
