@@ -1,0 +1,6 @@
+Detector,Median lead time (days),User-level FPR (%)
+DLP rule,0.0,0.9 +/- 0.6
+Daily anomaly score,0.0,5.3 +/- 2.5
+Rule-based automaton,0.0,5.5 +/- 2.3
+GRU, behavior only,2.0,9.5 +/- 3.1
+Proposed system,2.0,7.2 +/- 3.2

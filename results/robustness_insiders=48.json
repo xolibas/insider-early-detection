@@ -1,0 +1,4242 @@
+[
+  {
+    "seed": 0,
+    "metrics": {
+      "GRU, behavior only": {
+        "detector_name": "GRU, behavior only",
+        "detection": {
+          "detection_rate": 58.333333333333336,
+          "early_detection_rate": 58.333333333333336,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 3.2142857142857144,
+          "lead_time_iqr": [
+            2.0,
+            5.0
+          ],
+          "lead_time_distribution": [
+            5,
+            2,
+            2,
+            2,
+            3,
+            1,
+            4,
+            1,
+            5,
+            6,
+            5,
+            5,
+            1,
+            3
+          ],
+          "user_level_fpr": 14.772727272727273,
+          "alerts_per_normal_user_30d": 0.32670454545454547,
+          "user_level_precision": 35.0,
+          "pre_scenario_alert_rate": 12.5
+        },
+        "stage": {
+          "daily_stage_accuracy": 78.93544733861835,
+          "daily_stage_accuracy_threat": 23.275862068965516,
+          "per_stage_precision": [
+            0.7899262899262899,
+            0.0,
+            0.7391304347826086,
+            0.7307692307692307,
+            1.0
+          ],
+          "per_stage_recall": [
+            0.9877112135176651,
+            0.0,
+            0.22972972972972974,
+            0.3584905660377358,
+            0.75
+          ],
+          "per_stage_f1": [
+            0.8778156996587031,
+            0.0,
+            0.35051546391752575,
+            0.4810126582278481,
+            0.8571428571428571
+          ],
+          "macro_f1": 0.5132973357893869,
+          "confusion_matrix": [
+            [
+              643,
+              2,
+              2,
+              4,
+              0
+            ],
+            [
+              80,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              55,
+              0,
+              17,
+              2,
+              0
+            ],
+            [
+              31,
+              0,
+              3,
+              19,
+              0
+            ],
+            [
+              5,
+              0,
+              0,
+              1,
+              18
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.7276766300201416,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.3106815814971924,
+            "2": 1.5668914318084717,
+            "3": 2.589463472366333,
+            "4": 0.0
+          },
+          "brier_score": 0.07368188351392746,
+          "expected_calibration_error": 0.07185839616354989,
+          "roc_auc": 0.9126164760694621,
+          "pr_auc": 0.6462552904105916
+        }
+      },
+      "Proposed system": {
+        "detector_name": "Proposed system",
+        "detection": {
+          "detection_rate": 79.16666666666666,
+          "early_detection_rate": 75.0,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 3.789473684210526,
+          "lead_time_iqr": [
+            2.5,
+            5.0
+          ],
+          "lead_time_distribution": [
+            6,
+            3,
+            8,
+            2,
+            3,
+            3,
+            1,
+            5,
+            2,
+            2,
+            5,
+            4,
+            5,
+            4,
+            7,
+            3,
+            0,
+            6,
+            3
+          ],
+          "user_level_fpr": 10.795454545454545,
+          "alerts_per_normal_user_30d": 0.10795454545454546,
+          "user_level_precision": 50.0,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 77.57644394110986,
+          "daily_stage_accuracy_threat": 14.655172413793101,
+          "per_stage_precision": [
+            0.7777777777777778,
+            0.0,
+            0.0,
+            0.625,
+            0.8636363636363636
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.0,
+            0.2830188679245283,
+            0.7916666666666666
+          ],
+          "per_stage_f1": [
+            0.875,
+            0.0,
+            0.0,
+            0.38961038961038963,
+            0.8260869565217391
+          ],
+          "macro_f1": 0.41813946922642575,
+          "confusion_matrix": [
+            [
+              651,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              81,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              64,
+              0,
+              0,
+              9,
+              1
+            ],
+            [
+              36,
+              0,
+              0,
+              15,
+              2
+            ],
+            [
+              5,
+              0,
+              0,
+              0,
+              19
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.8242948055267334,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 2.005140781402588,
+            "2": 1.3575520515441895,
+            "3": 2.199585437774658,
+            "4": 0.0
+          },
+          "brier_score": 0.07790828496217728,
+          "expected_calibration_error": 0.08399134927950294,
+          "roc_auc": 0.9092545531554427,
+          "pr_auc": 0.7208002690704308
+        }
+      },
+      "Resource-state rule": {
+        "detector_name": "Resource-state rule",
+        "detection": {
+          "detection_rate": 12.5,
+          "early_detection_rate": 8.333333333333332,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 3.6666666666666665,
+          "lead_time_iqr": [
+            1.5,
+            5.5
+          ],
+          "lead_time_distribution": [
+            0,
+            8,
+            3
+          ],
+          "user_level_fpr": 3.4090909090909087,
+          "alerts_per_normal_user_30d": 0.017045454545454544,
+          "user_level_precision": 33.33333333333333,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "Isolation Forest": {
+        "detector_name": "Isolation Forest",
+        "detection": {
+          "detection_rate": 16.666666666666664,
+          "early_detection_rate": 12.5,
+          "lead_time_median": 5.0,
+          "lead_time_mean": 5.0,
+          "lead_time_iqr": [
+            3.75,
+            6.25
+          ],
+          "lead_time_distribution": [
+            10,
+            5,
+            0,
+            5
+          ],
+          "user_level_fpr": 5.113636363636364,
+          "alerts_per_normal_user_30d": 0.02556818181818182,
+          "user_level_precision": 30.76923076923077,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "Logistic Regression": {
+        "detector_name": "Logistic Regression",
+        "detection": {
+          "detection_rate": 91.66666666666666,
+          "early_detection_rate": 66.66666666666666,
+          "lead_time_median": 2.0,
+          "lead_time_mean": 2.3181818181818183,
+          "lead_time_iqr": [
+            0.25,
+            3.0
+          ],
+          "lead_time_distribution": [
+            4,
+            1,
+            2,
+            3,
+            9,
+            3,
+            0,
+            0,
+            2,
+            2,
+            0,
+            5,
+            2,
+            0,
+            1,
+            4,
+            5,
+            0,
+            3,
+            0,
+            2,
+            3
+          ],
+          "user_level_fpr": 7.954545454545454,
+          "alerts_per_normal_user_30d": 0.04261363636363636,
+          "user_level_precision": 61.111111111111114,
+          "pre_scenario_alert_rate": 4.166666666666666
+        }
+      },
+      "LSTM": {
+        "detector_name": "LSTM",
+        "detection": {
+          "detection_rate": 91.66666666666666,
+          "early_detection_rate": 83.33333333333334,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 3.1818181818181817,
+          "lead_time_iqr": [
+            2.0,
+            4.75
+          ],
+          "lead_time_distribution": [
+            6,
+            1,
+            8,
+            5,
+            3,
+            1,
+            0,
+            3,
+            3,
+            2,
+            2,
+            7,
+            4,
+            0,
+            5,
+            3,
+            5,
+            1,
+            3,
+            3,
+            2,
+            3
+          ],
+          "user_level_fpr": 6.8181818181818175,
+          "alerts_per_normal_user_30d": 0.056818181818181816,
+          "user_level_precision": 64.70588235294117,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 76.21744054360136,
+          "daily_stage_accuracy_threat": 9.482758620689655,
+          "per_stage_precision": [
+            0.7968176254589964,
+            0.0,
+            0.0,
+            0.0,
+            0.3333333333333333
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.9166666666666666
+          ],
+          "per_stage_f1": [
+            0.8869209809264306,
+            0.0,
+            0.0,
+            0.0,
+            0.4888888888888889
+          ],
+          "macro_f1": 0.27516197396306386,
+          "confusion_matrix": [
+            [
+              651,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              81,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              63,
+              0,
+              0,
+              0,
+              11
+            ],
+            [
+              20,
+              0,
+              0,
+              0,
+              33
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              22
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.7380305528640747,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 2.209703207015991,
+            "2": 1.4848403930664062,
+            "3": 1.3706825971603394,
+            "4": 0.0
+          },
+          "brier_score": 0.09400902688503265,
+          "expected_calibration_error": 0.09749923907600065,
+          "roc_auc": 0.9547199279966115,
+          "pr_auc": 0.8472917140207871
+        }
+      }
+    }
+  },
+  {
+    "seed": 1,
+    "metrics": {
+      "GRU, behavior only": {
+        "detector_name": "GRU, behavior only",
+        "detection": {
+          "detection_rate": 50.0,
+          "early_detection_rate": 50.0,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 3.4166666666666665,
+          "lead_time_iqr": [
+            3.0,
+            4.0
+          ],
+          "lead_time_distribution": [
+            5,
+            3,
+            4,
+            1,
+            6,
+            3,
+            3,
+            3,
+            3,
+            2,
+            4,
+            4
+          ],
+          "user_level_fpr": 11.931818181818182,
+          "alerts_per_normal_user_30d": 0.13920454545454544,
+          "user_level_precision": 36.36363636363637,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 75.84905660377359,
+          "daily_stage_accuracy_threat": 16.52173913043478,
+          "per_stage_precision": [
+            0.7553475935828877,
+            0.0,
+            1.0,
+            0.7,
+            0.8571428571428571
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.07894736842105263,
+            0.3111111111111111,
+            0.75
+          ],
+          "per_stage_f1": [
+            0.8606245239908606,
+            0.0,
+            0.14634146341463414,
+            0.4307692307692308,
+            0.8
+          ],
+          "macro_f1": 0.44754704363494513,
+          "confusion_matrix": [
+            [
+              565,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              85,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              63,
+              0,
+              6,
+              6,
+              1
+            ],
+            [
+              29,
+              0,
+              0,
+              14,
+              2
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              18
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.7493559122085571,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.7479199171066284,
+            "2": 1.511228084564209,
+            "3": 2.154240131378174,
+            "4": 0.0
+          },
+          "brier_score": 0.09254708886146545,
+          "expected_calibration_error": 0.09850295092793379,
+          "roc_auc": 0.9140140677157844,
+          "pr_auc": 0.7082063836392266
+        }
+      },
+      "Proposed system": {
+        "detector_name": "Proposed system",
+        "detection": {
+          "detection_rate": 75.0,
+          "early_detection_rate": 25.0,
+          "lead_time_median": 0.0,
+          "lead_time_mean": 0.8888888888888888,
+          "lead_time_iqr": [
+            0.0,
+            1.0
+          ],
+          "lead_time_distribution": [
+            5,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            3,
+            0,
+            3,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "user_level_fpr": 7.386363636363637,
+          "alerts_per_normal_user_30d": 0.045454545454545456,
+          "user_level_precision": 58.06451612903226,
+          "pre_scenario_alert_rate": 8.333333333333332
+        },
+        "stage": {
+          "daily_stage_accuracy": 73.20754716981132,
+          "daily_stage_accuracy_threat": 7.391304347826087,
+          "per_stage_precision": [
+            0.7262210796915167,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.7083333333333334
+          ],
+          "per_stage_f1": [
+            0.8413998510796724,
+            0.0,
+            0.0,
+            0.0,
+            0.8292682926829268
+          ],
+          "macro_f1": 0.33413362875251984,
+          "confusion_matrix": [
+            [
+              565,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              85,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              76,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              45,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0,
+              17
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 2.1041905879974365,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 3.1325745582580566,
+            "2": 1.172154426574707,
+            "3": 1.7357937097549438,
+            "4": 0.0
+          },
+          "brier_score": 0.11726555973291397,
+          "expected_calibration_error": 0.11463553697608833,
+          "roc_auc": 0.9231491416309013,
+          "pr_auc": 0.6880017045332305
+        }
+      },
+      "Resource-state rule": {
+        "detector_name": "Resource-state rule",
+        "detection": {
+          "detection_rate": 8.333333333333332,
+          "early_detection_rate": 8.333333333333332,
+          "lead_time_median": 4.5,
+          "lead_time_mean": 4.5,
+          "lead_time_iqr": [
+            3.25,
+            5.75
+          ],
+          "lead_time_distribution": [
+            2,
+            7
+          ],
+          "user_level_fpr": 6.8181818181818175,
+          "alerts_per_normal_user_30d": 0.036931818181818184,
+          "user_level_precision": 14.285714285714285,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "Isolation Forest": {
+        "detector_name": "Isolation Forest",
+        "detection": {
+          "detection_rate": 0.0,
+          "early_detection_rate": 0.0,
+          "lead_time_median": 0.0,
+          "lead_time_mean": 0.0,
+          "lead_time_iqr": [
+            0.0,
+            0.0
+          ],
+          "lead_time_distribution": [],
+          "user_level_fpr": 5.681818181818182,
+          "alerts_per_normal_user_30d": 0.03125,
+          "user_level_precision": 0.0,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "Logistic Regression": {
+        "detector_name": "Logistic Regression",
+        "detection": {
+          "detection_rate": 58.333333333333336,
+          "early_detection_rate": 29.166666666666668,
+          "lead_time_median": 0.5,
+          "lead_time_mean": 1.2857142857142858,
+          "lead_time_iqr": [
+            0.0,
+            2.75
+          ],
+          "lead_time_distribution": [
+            0,
+            0,
+            0,
+            2,
+            3,
+            1,
+            2,
+            4,
+            0,
+            0,
+            0,
+            0,
+            3,
+            3
+          ],
+          "user_level_fpr": 5.681818181818182,
+          "alerts_per_normal_user_30d": 0.03125,
+          "user_level_precision": 58.333333333333336,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "LSTM": {
+        "detector_name": "LSTM",
+        "detection": {
+          "detection_rate": 83.33333333333334,
+          "early_detection_rate": 75.0,
+          "lead_time_median": 4.0,
+          "lead_time_mean": 3.0,
+          "lead_time_iqr": [
+            1.0,
+            4.0
+          ],
+          "lead_time_distribution": [
+            6,
+            3,
+            4,
+            1,
+            5,
+            1,
+            4,
+            1,
+            0,
+            4,
+            3,
+            4,
+            3,
+            4,
+            4,
+            4,
+            1,
+            0,
+            4,
+            4
+          ],
+          "user_level_fpr": 7.954545454545454,
+          "alerts_per_normal_user_30d": 0.07954545454545454,
+          "user_level_precision": 58.82352941176471,
+          "pre_scenario_alert_rate": 4.166666666666666
+        },
+        "stage": {
+          "daily_stage_accuracy": 75.47169811320755,
+          "daily_stage_accuracy_threat": 15.217391304347828,
+          "per_stage_precision": [
+            0.7624831309041835,
+            0.0,
+            0.5714285714285714,
+            1.0,
+            0.6666666666666666
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.15789473684210525,
+            0.06666666666666667,
+            0.8333333333333334
+          ],
+          "per_stage_f1": [
+            0.8652373660030628,
+            0.0,
+            0.24742268041237114,
+            0.125,
+            0.7407407407407407
+          ],
+          "macro_f1": 0.3956801574312349,
+          "confusion_matrix": [
+            [
+              565,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              85,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              61,
+              0,
+              12,
+              0,
+              3
+            ],
+            [
+              26,
+              0,
+              9,
+              3,
+              7
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              20
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.7342164516448975,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 2.045118808746338,
+            "2": 1.4800136089324951,
+            "3": 1.5762776136398315,
+            "4": 0.0
+          },
+          "brier_score": 0.10889558494091034,
+          "expected_calibration_error": 0.11128159993732313,
+          "roc_auc": 0.9360097758702909,
+          "pr_auc": 0.7728653780617143
+        }
+      }
+    }
+  },
+  {
+    "seed": 2,
+    "metrics": {
+      "GRU, behavior only": {
+        "detector_name": "GRU, behavior only",
+        "detection": {
+          "detection_rate": 41.66666666666667,
+          "early_detection_rate": 41.66666666666667,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 3.0,
+          "lead_time_iqr": [
+            2.0,
+            4.0
+          ],
+          "lead_time_distribution": [
+            2,
+            4,
+            6,
+            3,
+            1,
+            4,
+            4,
+            1,
+            2,
+            3
+          ],
+          "user_level_fpr": 7.954545454545454,
+          "alerts_per_normal_user_30d": 0.09375,
+          "user_level_precision": 41.66666666666667,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 77.56696428571429,
+          "daily_stage_accuracy_threat": 11.842105263157894,
+          "per_stage_precision": [
+            0.7695852534562212,
+            0.0,
+            0.8,
+            1.0,
+            1.0
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.06060606060606061,
+            0.2,
+            0.4583333333333333
+          ],
+          "per_stage_f1": [
+            0.8697916666666666,
+            0.0,
+            0.11267605633802817,
+            0.3333333333333333,
+            0.6285714285714286
+          ],
+          "macro_f1": 0.3888744969818913,
+          "confusion_matrix": [
+            [
+              668,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              78,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              62,
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              47,
+              0,
+              1,
+              12,
+              0
+            ],
+            [
+              13,
+              0,
+              0,
+              0,
+              11
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.9307595491409302,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.6335904598236084,
+            "2": 1.4019659757614136,
+            "3": 2.898752450942993,
+            "4": 0.0
+          },
+          "brier_score": 0.08080925047397614,
+          "expected_calibration_error": 0.08289771309760649,
+          "roc_auc": 0.8868359375,
+          "pr_auc": 0.653739324199365
+        }
+      },
+      "Proposed system": {
+        "detector_name": "Proposed system",
+        "detection": {
+          "detection_rate": 75.0,
+          "early_detection_rate": 50.0,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 2.6666666666666665,
+          "lead_time_iqr": [
+            0.0,
+            4.75
+          ],
+          "lead_time_distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            3,
+            1,
+            8,
+            4,
+            5,
+            2,
+            5,
+            5,
+            6,
+            3,
+            3
+          ],
+          "user_level_fpr": 16.477272727272727,
+          "alerts_per_normal_user_30d": 0.3068181818181818,
+          "user_level_precision": 38.297872340425535,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 76.22767857142857,
+          "daily_stage_accuracy_threat": 6.578947368421052,
+          "per_stage_precision": [
+            0.784037558685446,
+            0.0,
+            0.0,
+            0.0,
+            0.3409090909090909
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.625
+          ],
+          "per_stage_f1": [
+            0.8789473684210526,
+            0.0,
+            0.0,
+            0.0,
+            0.4411764705882353
+          ],
+          "macro_f1": 0.2640247678018576,
+          "confusion_matrix": [
+            [
+              668,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              78,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              62,
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              35,
+              0,
+              0,
+              0,
+              25
+            ],
+            [
+              9,
+              0,
+              0,
+              0,
+              15
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 2.457869529724121,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 3.2398934364318848,
+            "2": 1.8178128004074097,
+            "3": 2.1453020572662354,
+            "4": 0.0
+          },
+          "brier_score": 0.10528664290904999,
+          "expected_calibration_error": 0.10172108361231429,
+          "roc_auc": 0.84236328125,
+          "pr_auc": 0.6418143058644538
+        }
+      },
+      "Resource-state rule": {
+        "detector_name": "Resource-state rule",
+        "detection": {
+          "detection_rate": 12.5,
+          "early_detection_rate": 12.5,
+          "lead_time_median": 2.0,
+          "lead_time_mean": 2.0,
+          "lead_time_iqr": [
+            1.5,
+            2.5
+          ],
+          "lead_time_distribution": [
+            3,
+            2,
+            1
+          ],
+          "user_level_fpr": 5.113636363636364,
+          "alerts_per_normal_user_30d": 0.02556818181818182,
+          "user_level_precision": 25.0,
+          "pre_scenario_alert_rate": 4.166666666666666
+        }
+      },
+      "Isolation Forest": {
+        "detector_name": "Isolation Forest",
+        "detection": {
+          "detection_rate": 29.166666666666668,
+          "early_detection_rate": 16.666666666666664,
+          "lead_time_median": 1.0,
+          "lead_time_mean": 1.7142857142857142,
+          "lead_time_iqr": [
+            0.0,
+            2.5
+          ],
+          "lead_time_distribution": [
+            0,
+            3,
+            6,
+            2,
+            0,
+            1,
+            0
+          ],
+          "user_level_fpr": 7.954545454545454,
+          "alerts_per_normal_user_30d": 0.04261363636363636,
+          "user_level_precision": 33.33333333333333,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "Logistic Regression": {
+        "detector_name": "Logistic Regression",
+        "detection": {
+          "detection_rate": 83.33333333333334,
+          "early_detection_rate": 62.5,
+          "lead_time_median": 2.0,
+          "lead_time_mean": 2.4,
+          "lead_time_iqr": [
+            0.75,
+            4.0
+          ],
+          "lead_time_distribution": [
+            2,
+            0,
+            1,
+            4,
+            3,
+            2,
+            0,
+            0,
+            3,
+            2,
+            1,
+            0,
+            6,
+            5,
+            5,
+            5,
+            4,
+            0,
+            3,
+            2
+          ],
+          "user_level_fpr": 7.386363636363637,
+          "alerts_per_normal_user_30d": 0.05397727272727273,
+          "user_level_precision": 60.60606060606061,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "LSTM": {
+        "detector_name": "LSTM",
+        "detection": {
+          "detection_rate": 87.5,
+          "early_detection_rate": 75.0,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 3.4761904761904763,
+          "lead_time_iqr": [
+            2.0,
+            5.0
+          ],
+          "lead_time_distribution": [
+            3,
+            2,
+            3,
+            6,
+            3,
+            4,
+            1,
+            2,
+            0,
+            10,
+            6,
+            0,
+            5,
+            6,
+            5,
+            5,
+            2,
+            5,
+            0,
+            3,
+            2
+          ],
+          "user_level_fpr": 9.659090909090908,
+          "alerts_per_normal_user_30d": 0.14204545454545456,
+          "user_level_precision": 55.26315789473685,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 76.5625,
+          "daily_stage_accuracy_threat": 7.894736842105263,
+          "per_stage_precision": [
+            0.801920768307323,
+            0.0,
+            0.0,
+            0.0,
+            0.2857142857142857
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.75
+          ],
+          "per_stage_f1": [
+            0.8900732844770153,
+            0.0,
+            0.0,
+            0.0,
+            0.41379310344827586
+          ],
+          "macro_f1": 0.26077327758505825,
+          "confusion_matrix": [
+            [
+              668,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              75,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              54,
+              0,
+              0,
+              0,
+              12
+            ],
+            [
+              30,
+              0,
+              0,
+              0,
+              30
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              18
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.9212535619735718,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 2.3424794673919678,
+            "2": 1.6816182136535645,
+            "3": 1.6372588872909546,
+            "4": 0.0
+          },
+          "brier_score": 0.09601132571697235,
+          "expected_calibration_error": 0.09840751433512196,
+          "roc_auc": 0.9583333333333334,
+          "pr_auc": 0.8025986969164239
+        }
+      }
+    }
+  },
+  {
+    "seed": 3,
+    "metrics": {
+      "GRU, behavior only": {
+        "detector_name": "GRU, behavior only",
+        "detection": {
+          "detection_rate": 62.5,
+          "early_detection_rate": 62.5,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 2.6666666666666665,
+          "lead_time_iqr": [
+            1.0,
+            3.5
+          ],
+          "lead_time_distribution": [
+            3,
+            3,
+            2,
+            5,
+            5,
+            1,
+            5,
+            1,
+            2,
+            1,
+            1,
+            1,
+            4,
+            3,
+            3
+          ],
+          "user_level_fpr": 10.227272727272728,
+          "alerts_per_normal_user_30d": 0.10795454545454546,
+          "user_level_precision": 45.45454545454545,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 74.875,
+          "daily_stage_accuracy_threat": 16.59751037344398,
+          "per_stage_precision": [
+            0.7394179894179894,
+            0.0,
+            0.7,
+            0.9473684210526315,
+            1.0
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.09210526315789473,
+            0.36,
+            0.625
+          ],
+          "per_stage_f1": [
+            0.850190114068441,
+            0.0,
+            0.16279069767441862,
+            0.5217391304347826,
+            0.7692307692307693
+          ],
+          "macro_f1": 0.46079014228168225,
+          "confusion_matrix": [
+            [
+              559,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              91,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              68,
+              0,
+              7,
+              1,
+              0
+            ],
+            [
+              29,
+              0,
+              3,
+              18,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0,
+              15
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.8161753416061401,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.8309619426727295,
+            "2": 1.5088683366775513,
+            "3": 2.2563700675964355,
+            "4": 0.0
+          },
+          "brier_score": 0.07559353113174438,
+          "expected_calibration_error": 0.0782008382040658,
+          "roc_auc": 0.9129527698863636,
+          "pr_auc": 0.7513821481714601
+        }
+      },
+      "Proposed system": {
+        "detector_name": "Proposed system",
+        "detection": {
+          "detection_rate": 91.66666666666666,
+          "early_detection_rate": 79.16666666666666,
+          "lead_time_median": 4.0,
+          "lead_time_mean": 3.409090909090909,
+          "lead_time_iqr": [
+            2.25,
+            4.75
+          ],
+          "lead_time_distribution": [
+            1,
+            4,
+            4,
+            6,
+            3,
+            0,
+            3,
+            5,
+            1,
+            9,
+            4,
+            4,
+            2,
+            5,
+            3,
+            4,
+            4,
+            0,
+            5,
+            3,
+            5,
+            0
+          ],
+          "user_level_fpr": 12.5,
+          "alerts_per_normal_user_30d": 0.15625,
+          "user_level_precision": 50.0,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 74.125,
+          "daily_stage_accuracy_threat": 22.40663900414938,
+          "per_stage_precision": [
+            0.7722063037249284,
+            0.0,
+            0.8,
+            0.6153846153846154,
+            0.4
+          ],
+          "per_stage_recall": [
+            0.964221824686941,
+            0.0,
+            0.05263157894736842,
+            0.64,
+            0.75
+          ],
+          "per_stage_f1": [
+            0.8575974542561655,
+            0.0,
+            0.09876543209876543,
+            0.6274509803921569,
+            0.5217391304347826
+          ],
+          "macro_f1": 0.4211105994363741,
+          "confusion_matrix": [
+            [
+              539,
+              0,
+              0,
+              0,
+              20
+            ],
+            [
+              86,
+              0,
+              1,
+              1,
+              3
+            ],
+            [
+              52,
+              0,
+              4,
+              18,
+              2
+            ],
+            [
+              16,
+              0,
+              0,
+              32,
+              2
+            ],
+            [
+              5,
+              0,
+              0,
+              1,
+              18
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.8456662893295288,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 2.2817561626434326,
+            "2": 1.4209064245224,
+            "3": 1.697617769241333,
+            "4": 0.0
+          },
+          "brier_score": 0.08895979076623917,
+          "expected_calibration_error": 0.09595230121107307,
+          "roc_auc": 0.9532285748106062,
+          "pr_auc": 0.763837411074585
+        }
+      },
+      "Resource-state rule": {
+        "detector_name": "Resource-state rule",
+        "detection": {
+          "detection_rate": 8.333333333333332,
+          "early_detection_rate": 8.333333333333332,
+          "lead_time_median": 6.0,
+          "lead_time_mean": 6.0,
+          "lead_time_iqr": [
+            5.5,
+            6.5
+          ],
+          "lead_time_distribution": [
+            7,
+            5
+          ],
+          "user_level_fpr": 6.8181818181818175,
+          "alerts_per_normal_user_30d": 0.03409090909090909,
+          "user_level_precision": 14.285714285714285,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "Isolation Forest": {
+        "detector_name": "Isolation Forest",
+        "detection": {
+          "detection_rate": 8.333333333333332,
+          "early_detection_rate": 8.333333333333332,
+          "lead_time_median": 3.5,
+          "lead_time_mean": 3.5,
+          "lead_time_iqr": [
+            3.25,
+            3.75
+          ],
+          "lead_time_distribution": [
+            4,
+            3
+          ],
+          "user_level_fpr": 5.681818181818182,
+          "alerts_per_normal_user_30d": 0.028409090909090908,
+          "user_level_precision": 16.666666666666664,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "Logistic Regression": {
+        "detector_name": "Logistic Regression",
+        "detection": {
+          "detection_rate": 100.0,
+          "early_detection_rate": 87.5,
+          "lead_time_median": 2.5,
+          "lead_time_mean": 2.5416666666666665,
+          "lead_time_iqr": [
+            1.0,
+            4.0
+          ],
+          "lead_time_distribution": [
+            3,
+            4,
+            3,
+            1,
+            4,
+            4,
+            4,
+            6,
+            2,
+            2,
+            1,
+            0,
+            3,
+            1,
+            2,
+            1,
+            3,
+            5,
+            1,
+            4,
+            2,
+            5,
+            0,
+            0
+          ],
+          "user_level_fpr": 2.840909090909091,
+          "alerts_per_normal_user_30d": 0.017045454545454544,
+          "user_level_precision": 82.75862068965517,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "LSTM": {
+        "detector_name": "LSTM",
+        "detection": {
+          "detection_rate": 83.33333333333334,
+          "early_detection_rate": 79.16666666666666,
+          "lead_time_median": 2.0,
+          "lead_time_mean": 2.25,
+          "lead_time_iqr": [
+            1.0,
+            3.0
+          ],
+          "lead_time_distribution": [
+            3,
+            3,
+            3,
+            1,
+            0,
+            4,
+            4,
+            1,
+            2,
+            1,
+            1,
+            3,
+            1,
+            2,
+            2,
+            2,
+            5,
+            2,
+            4,
+            1
+          ],
+          "user_level_fpr": 5.113636363636364,
+          "alerts_per_normal_user_30d": 0.02556818181818182,
+          "user_level_precision": 68.96551724137932,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 72.75,
+          "daily_stage_accuracy_threat": 9.54356846473029,
+          "per_stage_precision": [
+            0.7384412153236459,
+            0.0,
+            0.0,
+            0.0,
+            0.5348837209302325
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.9583333333333334
+          ],
+          "per_stage_f1": [
+            0.8495440729483282,
+            0.0,
+            0.0,
+            0.0,
+            0.6865671641791045
+          ],
+          "macro_f1": 0.30722224742548654,
+          "confusion_matrix": [
+            [
+              559,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              91,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              70,
+              0,
+              0,
+              0,
+              6
+            ],
+            [
+              36,
+              0,
+              0,
+              0,
+              14
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              23
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.9564738273620605,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 2.4214367866516113,
+            "2": 1.8246893882751465,
+            "3": 1.310552954673767,
+            "4": 0.0
+          },
+          "brier_score": 0.10121969878673553,
+          "expected_calibration_error": 0.10393690920900553,
+          "roc_auc": 0.9486120975378789,
+          "pr_auc": 0.7520525545538759
+        }
+      }
+    }
+  },
+  {
+    "seed": 4,
+    "metrics": {
+      "GRU, behavior only": {
+        "detector_name": "GRU, behavior only",
+        "detection": {
+          "detection_rate": 70.83333333333334,
+          "early_detection_rate": 58.333333333333336,
+          "lead_time_median": 4.0,
+          "lead_time_mean": 2.764705882352941,
+          "lead_time_iqr": [
+            1.0,
+            4.0
+          ],
+          "lead_time_distribution": [
+            0,
+            2,
+            1,
+            4,
+            4,
+            0,
+            4,
+            4,
+            0,
+            4,
+            3,
+            1,
+            4,
+            5,
+            6,
+            1,
+            4
+          ],
+          "user_level_fpr": 8.522727272727272,
+          "alerts_per_normal_user_30d": 0.17613636363636365,
+          "user_level_precision": 53.125,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 74.80211081794195,
+          "daily_stage_accuracy_threat": 23.293172690763054,
+          "per_stage_precision": [
+            0.7344877344877345,
+            0.0,
+            0.9,
+            0.8235294117647058,
+            1.0
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.11538461538461539,
+            0.49122807017543857,
+            0.875
+          ],
+          "per_stage_f1": [
+            0.8469217970049917,
+            0.0,
+            0.20454545454545456,
+            0.6153846153846154,
+            0.9333333333333333
+          ],
+          "macro_f1": 0.520037040053679,
+          "confusion_matrix": [
+            [
+              509,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              90,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              64,
+              0,
+              9,
+              5,
+              0
+            ],
+            [
+              28,
+              0,
+              1,
+              28,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              1,
+              21
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.637505054473877,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.9702742099761963,
+            "2": 1.2872588634490967,
+            "3": 1.5913645029067993,
+            "4": 0.0
+          },
+          "brier_score": 0.06512211263179779,
+          "expected_calibration_error": 0.06500205978023817,
+          "roc_auc": 0.9611341893252769,
+          "pr_auc": 0.8152724371299271
+        }
+      },
+      "Proposed system": {
+        "detector_name": "Proposed system",
+        "detection": {
+          "detection_rate": 66.66666666666666,
+          "early_detection_rate": 0.0,
+          "lead_time_median": 0.0,
+          "lead_time_mean": 0.0,
+          "lead_time_iqr": [
+            0.0,
+            0.0
+          ],
+          "lead_time_distribution": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "user_level_fpr": 11.363636363636363,
+          "alerts_per_normal_user_30d": 0.7045454545454546,
+          "user_level_precision": 44.44444444444444,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 68.73350923482849,
+          "daily_stage_accuracy_threat": 4.819277108433735,
+          "per_stage_precision": [
+            0.6823056300268097,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5
+          ],
+          "per_stage_f1": [
+            0.8111553784860558,
+            0.0,
+            0.0,
+            0.0,
+            0.6666666666666666
+          ],
+          "macro_f1": 0.2955644090305445,
+          "confusion_matrix": [
+            [
+              509,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              90,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              78,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              57,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              0,
+              0,
+              0,
+              12
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 2.49800181388855,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 3.6089260578155518,
+            "2": 1.0904042720794678,
+            "3": 2.670097827911377,
+            "4": 0.0
+          },
+          "brier_score": 0.12531523406505585,
+          "expected_calibration_error": 0.12132140428520799,
+          "roc_auc": 0.6794436052366566,
+          "pr_auc": 0.37777374729046154
+        }
+      },
+      "Resource-state rule": {
+        "detector_name": "Resource-state rule",
+        "detection": {
+          "detection_rate": 8.333333333333332,
+          "early_detection_rate": 8.333333333333332,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 3.0,
+          "lead_time_iqr": [
+            3.0,
+            3.0
+          ],
+          "lead_time_distribution": [
+            3,
+            3
+          ],
+          "user_level_fpr": 9.090909090909092,
+          "alerts_per_normal_user_30d": 0.045454545454545456,
+          "user_level_precision": 11.11111111111111,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "Isolation Forest": {
+        "detector_name": "Isolation Forest",
+        "detection": {
+          "detection_rate": 4.166666666666666,
+          "early_detection_rate": 4.166666666666666,
+          "lead_time_median": 2.0,
+          "lead_time_mean": 2.0,
+          "lead_time_iqr": [
+            2.0,
+            2.0
+          ],
+          "lead_time_distribution": [
+            2
+          ],
+          "user_level_fpr": 11.363636363636363,
+          "alerts_per_normal_user_30d": 0.05965909090909091,
+          "user_level_precision": 4.761904761904762,
+          "pre_scenario_alert_rate": 4.166666666666666
+        }
+      },
+      "Logistic Regression": {
+        "detector_name": "Logistic Regression",
+        "detection": {
+          "detection_rate": 70.83333333333334,
+          "early_detection_rate": 41.66666666666667,
+          "lead_time_median": 2.0,
+          "lead_time_mean": 1.588235294117647,
+          "lead_time_iqr": [
+            0.0,
+            3.0
+          ],
+          "lead_time_distribution": [
+            3,
+            0,
+            0,
+            4,
+            3,
+            3,
+            3,
+            2,
+            0,
+            2,
+            4,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0
+          ],
+          "user_level_fpr": 4.545454545454546,
+          "alerts_per_normal_user_30d": 0.028409090909090908,
+          "user_level_precision": 68.0,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "LSTM": {
+        "detector_name": "LSTM",
+        "detection": {
+          "detection_rate": 8.333333333333332,
+          "early_detection_rate": 8.333333333333332,
+          "lead_time_median": 2.5,
+          "lead_time_mean": 2.5,
+          "lead_time_iqr": [
+            2.25,
+            2.75
+          ],
+          "lead_time_distribution": [
+            3,
+            2
+          ],
+          "user_level_fpr": 2.840909090909091,
+          "alerts_per_normal_user_30d": 0.017045454545454544,
+          "user_level_precision": 28.57142857142857,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 68.86543535620054,
+          "daily_stage_accuracy_threat": 5.220883534136546,
+          "per_stage_precision": [
+            0.6832214765100671,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.5416666666666666
+          ],
+          "per_stage_f1": [
+            0.8118022328548644,
+            0.0,
+            0.0,
+            0.0,
+            0.7027027027027027
+          ],
+          "macro_f1": 0.3029009871115134,
+          "confusion_matrix": [
+            [
+              509,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              90,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              78,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              57,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              11,
+              0,
+              0,
+              0,
+              13
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 3.2694623470306396,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 5.671331405639648,
+            "2": 2.31313157081604,
+            "3": 0.7857007384300232,
+            "4": 0.0
+          },
+          "brier_score": 0.12437977641820908,
+          "expected_calibration_error": 0.1216250312770164,
+          "roc_auc": 0.9108446626384692,
+          "pr_auc": 0.5440984591252308
+        }
+      }
+    }
+  },
+  {
+    "seed": 5,
+    "metrics": {
+      "GRU, behavior only": {
+        "detector_name": "GRU, behavior only",
+        "detection": {
+          "detection_rate": 45.83333333333333,
+          "early_detection_rate": 41.66666666666667,
+          "lead_time_median": 4.0,
+          "lead_time_mean": 3.6363636363636362,
+          "lead_time_iqr": [
+            2.5,
+            4.5
+          ],
+          "lead_time_distribution": [
+            2,
+            2,
+            5,
+            5,
+            8,
+            4,
+            0,
+            4,
+            3,
+            3,
+            4
+          ],
+          "user_level_fpr": 16.477272727272727,
+          "alerts_per_normal_user_30d": 0.26704545454545453,
+          "user_level_precision": 27.500000000000004,
+          "pre_scenario_alert_rate": 12.5
+        },
+        "stage": {
+          "daily_stage_accuracy": 80.82191780821918,
+          "daily_stage_accuracy_threat": 11.52073732718894,
+          "per_stage_precision": [
+            0.8156822810590632,
+            0.0,
+            0.391304347826087,
+            1.0,
+            1.0
+          ],
+          "per_stage_recall": [
+            0.9950310559006211,
+            0.0,
+            0.1323529411764706,
+            0.10869565217391304,
+            0.4583333333333333
+          ],
+          "per_stage_f1": [
+            0.8964745383324007,
+            0.0,
+            0.1978021978021978,
+            0.19607843137254902,
+            0.6285714285714286
+          ],
+          "macro_f1": 0.3837853192157152,
+          "confusion_matrix": [
+            [
+              801,
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              76,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              59,
+              0,
+              9,
+              0,
+              0
+            ],
+            [
+              33,
+              0,
+              8,
+              5,
+              0
+            ],
+            [
+              13,
+              0,
+              0,
+              0,
+              11
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 2.0256588459014893,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.5689060688018799,
+            "2": 1.6457070112228394,
+            "3": 3.371751308441162,
+            "4": 0.0
+          },
+          "brier_score": 0.07380887120962143,
+          "expected_calibration_error": 0.07535888417578374,
+          "roc_auc": 0.9058450323974083,
+          "pr_auc": 0.571944163524576
+        }
+      },
+      "Proposed system": {
+        "detector_name": "Proposed system",
+        "detection": {
+          "detection_rate": 79.16666666666666,
+          "early_detection_rate": 62.5,
+          "lead_time_median": 4.0,
+          "lead_time_mean": 3.6315789473684212,
+          "lead_time_iqr": [
+            3.0,
+            5.5
+          ],
+          "lead_time_distribution": [
+            6,
+            4,
+            0,
+            0,
+            3,
+            6,
+            6,
+            4,
+            0,
+            3,
+            7,
+            4,
+            3,
+            5,
+            3,
+            7,
+            3,
+            5,
+            0
+          ],
+          "user_level_fpr": 8.522727272727272,
+          "alerts_per_normal_user_30d": 0.08806818181818182,
+          "user_level_precision": 55.88235294117647,
+          "pre_scenario_alert_rate": 12.5
+        },
+        "stage": {
+          "daily_stage_accuracy": 82.1917808219178,
+          "daily_stage_accuracy_threat": 17.050691244239633,
+          "per_stage_precision": [
+            0.8452631578947368,
+            0.0,
+            0.4067796610169492,
+            0.0,
+            1.0
+          ],
+          "per_stage_recall": [
+            0.9975155279503105,
+            0.0,
+            0.35294117647058826,
+            0.0,
+            0.5416666666666666
+          ],
+          "per_stage_f1": [
+            0.9150997150997151,
+            0.0,
+            0.3779527559055118,
+            0.0,
+            0.7027027027027027
+          ],
+          "macro_f1": 0.399151034741586,
+          "confusion_matrix": [
+            [
+              803,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              79,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              44,
+              0,
+              24,
+              0,
+              0
+            ],
+            [
+              18,
+              0,
+              28,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              5,
+              0,
+              13
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.7605100870132446,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.5924232006072998,
+            "2": 1.7089980840682983,
+            "3": 2.125328779220581,
+            "4": 0.0
+          },
+          "brier_score": 0.07926207035779953,
+          "expected_calibration_error": 0.08095291614944367,
+          "roc_auc": 0.9288831893448524,
+          "pr_auc": 0.6244861834800698
+        }
+      },
+      "Resource-state rule": {
+        "detector_name": "Resource-state rule",
+        "detection": {
+          "detection_rate": 8.333333333333332,
+          "early_detection_rate": 8.333333333333332,
+          "lead_time_median": 3.5,
+          "lead_time_mean": 3.5,
+          "lead_time_iqr": [
+            3.25,
+            3.75
+          ],
+          "lead_time_distribution": [
+            4,
+            3
+          ],
+          "user_level_fpr": 3.977272727272727,
+          "alerts_per_normal_user_30d": 0.019886363636363636,
+          "user_level_precision": 22.22222222222222,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "Isolation Forest": {
+        "detector_name": "Isolation Forest",
+        "detection": {
+          "detection_rate": 12.5,
+          "early_detection_rate": 4.166666666666666,
+          "lead_time_median": 0.0,
+          "lead_time_mean": 1.6666666666666667,
+          "lead_time_iqr": [
+            0.0,
+            2.5
+          ],
+          "lead_time_distribution": [
+            0,
+            5,
+            0
+          ],
+          "user_level_fpr": 5.681818181818182,
+          "alerts_per_normal_user_30d": 0.028409090909090908,
+          "user_level_precision": 23.076923076923077,
+          "pre_scenario_alert_rate": 8.333333333333332
+        }
+      },
+      "Logistic Regression": {
+        "detector_name": "Logistic Regression",
+        "detection": {
+          "detection_rate": 83.33333333333334,
+          "early_detection_rate": 54.166666666666664,
+          "lead_time_median": 1.5,
+          "lead_time_mean": 1.6,
+          "lead_time_iqr": [
+            0.0,
+            2.25
+          ],
+          "lead_time_distribution": [
+            5,
+            2,
+            1,
+            2,
+            0,
+            0,
+            0,
+            3,
+            4,
+            1,
+            0,
+            0,
+            2,
+            2,
+            0,
+            2,
+            4,
+            1,
+            3,
+            0
+          ],
+          "user_level_fpr": 7.386363636363637,
+          "alerts_per_normal_user_30d": 0.03977272727272727,
+          "user_level_precision": 60.60606060606061,
+          "pre_scenario_alert_rate": 4.166666666666666
+        }
+      },
+      "LSTM": {
+        "detector_name": "LSTM",
+        "detection": {
+          "detection_rate": 70.83333333333334,
+          "early_detection_rate": 70.83333333333334,
+          "lead_time_median": 5.0,
+          "lead_time_mean": 4.411764705882353,
+          "lead_time_iqr": [
+            3.0,
+            6.0
+          ],
+          "lead_time_distribution": [
+            6,
+            3,
+            2,
+            6,
+            6,
+            4,
+            4,
+            6,
+            5,
+            1,
+            7,
+            4,
+            3,
+            6,
+            5,
+            2,
+            5
+          ],
+          "user_level_fpr": 11.363636363636363,
+          "alerts_per_normal_user_30d": 0.12215909090909091,
+          "user_level_precision": 45.94594594594595,
+          "pre_scenario_alert_rate": 4.166666666666666
+        },
+        "stage": {
+          "daily_stage_accuracy": 84.54011741682974,
+          "daily_stage_accuracy_threat": 27.188940092165897,
+          "per_stage_precision": [
+            0.8500527983104541,
+            0.0,
+            0.675,
+            0.85,
+            1.0
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.39705882352941174,
+            0.3695652173913043,
+            0.625
+          ],
+          "per_stage_f1": [
+            0.9189497716894978,
+            0.0,
+            0.5,
+            0.5151515151515151,
+            0.7692307692307693
+          ],
+          "macro_f1": 0.5406664112143564,
+          "confusion_matrix": [
+            [
+              805,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              79,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              38,
+              0,
+              27,
+              3,
+              0
+            ],
+            [
+              17,
+              0,
+              12,
+              17,
+              0
+            ],
+            [
+              8,
+              0,
+              1,
+              0,
+              15
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.7025766372680664,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.454280138015747,
+            "2": 1.847448468208313,
+            "3": 1.9148406982421875,
+            "4": 0.0
+          },
+          "brier_score": 0.05759415775537491,
+          "expected_calibration_error": 0.05884829197450744,
+          "roc_auc": 0.943473272138229,
+          "pr_auc": 0.7087814487352401
+        }
+      }
+    }
+  },
+  {
+    "seed": 6,
+    "metrics": {
+      "GRU, behavior only": {
+        "detector_name": "GRU, behavior only",
+        "detection": {
+          "detection_rate": 45.83333333333333,
+          "early_detection_rate": 45.83333333333333,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 3.0,
+          "lead_time_iqr": [
+            2.0,
+            4.0
+          ],
+          "lead_time_distribution": [
+            1,
+            2,
+            3,
+            5,
+            2,
+            3,
+            4,
+            3,
+            4,
+            2,
+            4
+          ],
+          "user_level_fpr": 7.386363636363637,
+          "alerts_per_normal_user_30d": 0.09375,
+          "user_level_precision": 45.83333333333333,
+          "pre_scenario_alert_rate": 4.166666666666666
+        },
+        "stage": {
+          "daily_stage_accuracy": 78.04597701149424,
+          "daily_stage_accuracy_threat": 17.391304347826086,
+          "per_stage_precision": [
+            0.7802197802197802,
+            0.0,
+            0.6666666666666666,
+            0.7391304347826086,
+            0.8947368421052632
+          ],
+          "per_stage_recall": [
+            0.9984375,
+            0.0,
+            0.08955223880597014,
+            0.38636363636363635,
+            0.7083333333333334
+          ],
+          "per_stage_f1": [
+            0.8759424263193969,
+            0.0,
+            0.15789473684210525,
+            0.5074626865671642,
+            0.7906976744186046
+          ],
+          "macro_f1": 0.46639950482945425,
+          "confusion_matrix": [
+            [
+              639,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              94,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              55,
+              0,
+              6,
+              6,
+              0
+            ],
+            [
+              24,
+              0,
+              1,
+              17,
+              2
+            ],
+            [
+              7,
+              0,
+              0,
+              0,
+              17
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 2.021084785461426,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.4319130182266235,
+            "2": 2.289572238922119,
+            "3": 2.884326934814453,
+            "4": 0.0
+          },
+          "brier_score": 0.07092923671007156,
+          "expected_calibration_error": 0.0722224566243835,
+          "roc_auc": 0.8848581503014644,
+          "pr_auc": 0.7002698850735373
+        }
+      },
+      "Proposed system": {
+        "detector_name": "Proposed system",
+        "detection": {
+          "detection_rate": 75.0,
+          "early_detection_rate": 70.83333333333334,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 3.1666666666666665,
+          "lead_time_iqr": [
+            1.25,
+            4.75
+          ],
+          "lead_time_distribution": [
+            0,
+            3,
+            4,
+            8,
+            5,
+            5,
+            5,
+            1,
+            1,
+            1,
+            2,
+            3,
+            1,
+            4,
+            4,
+            3,
+            2,
+            5
+          ],
+          "user_level_fpr": 13.068181818181818,
+          "alerts_per_normal_user_30d": 0.10795454545454546,
+          "user_level_precision": 43.90243902439025,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 76.7816091954023,
+          "daily_stage_accuracy_threat": 12.173913043478262,
+          "per_stage_precision": [
+            0.7628128724672228,
+            0.0,
+            0.0,
+            0.8461538461538461,
+            0.9444444444444444
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.0,
+            0.25,
+            0.7083333333333334
+          ],
+          "per_stage_f1": [
+            0.8654496281271129,
+            0.0,
+            0.0,
+            0.38596491228070173,
+            0.8095238095238095
+          ],
+          "macro_f1": 0.41218766998632483,
+          "confusion_matrix": [
+            [
+              640,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              95,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              65,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              32,
+              0,
+              0,
+              11,
+              1
+            ],
+            [
+              7,
+              0,
+              0,
+              0,
+              17
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.8011229038238525,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.4445329904556274,
+            "2": 1.8930245637893677,
+            "3": 2.43109130859375,
+            "4": 0.0
+          },
+          "brier_score": 0.0908222496509552,
+          "expected_calibration_error": 0.09516105736423841,
+          "roc_auc": 0.9190622308354867,
+          "pr_auc": 0.7403375209211008
+        }
+      },
+      "Resource-state rule": {
+        "detector_name": "Resource-state rule",
+        "detection": {
+          "detection_rate": 0.0,
+          "early_detection_rate": 0.0,
+          "lead_time_median": 0.0,
+          "lead_time_mean": 0.0,
+          "lead_time_iqr": [
+            0.0,
+            0.0
+          ],
+          "lead_time_distribution": [],
+          "user_level_fpr": 5.681818181818182,
+          "alerts_per_normal_user_30d": 0.028409090909090908,
+          "user_level_precision": 0.0,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "Isolation Forest": {
+        "detector_name": "Isolation Forest",
+        "detection": {
+          "detection_rate": 0.0,
+          "early_detection_rate": 0.0,
+          "lead_time_median": 0.0,
+          "lead_time_mean": 0.0,
+          "lead_time_iqr": [
+            0.0,
+            0.0
+          ],
+          "lead_time_distribution": [],
+          "user_level_fpr": 3.977272727272727,
+          "alerts_per_normal_user_30d": 0.019886363636363636,
+          "user_level_precision": 0.0,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "Logistic Regression": {
+        "detector_name": "Logistic Regression",
+        "detection": {
+          "detection_rate": 79.16666666666666,
+          "early_detection_rate": 58.333333333333336,
+          "lead_time_median": 1.0,
+          "lead_time_mean": 1.631578947368421,
+          "lead_time_iqr": [
+            0.5,
+            3.0
+          ],
+          "lead_time_distribution": [
+            0,
+            0,
+            3,
+            4,
+            4,
+            1,
+            1,
+            1,
+            1,
+            2,
+            0,
+            1,
+            4,
+            0,
+            3,
+            4,
+            1,
+            1,
+            0
+          ],
+          "user_level_fpr": 6.8181818181818175,
+          "alerts_per_normal_user_30d": 0.036931818181818184,
+          "user_level_precision": 61.29032258064516,
+          "pre_scenario_alert_rate": 4.166666666666666
+        }
+      },
+      "LSTM": {
+        "detector_name": "LSTM",
+        "detection": {
+          "detection_rate": 66.66666666666666,
+          "early_detection_rate": 66.66666666666666,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 2.6875,
+          "lead_time_iqr": [
+            1.75,
+            3.25
+          ],
+          "lead_time_distribution": [
+            2,
+            1,
+            3,
+            2,
+            3,
+            4,
+            3,
+            1,
+            2,
+            1,
+            4,
+            3,
+            3,
+            4,
+            1,
+            6
+          ],
+          "user_level_fpr": 8.522727272727272,
+          "alerts_per_normal_user_30d": 0.10227272727272728,
+          "user_level_precision": 51.61290322580645,
+          "pre_scenario_alert_rate": 4.166666666666666
+        },
+        "stage": {
+          "daily_stage_accuracy": 77.93103448275862,
+          "daily_stage_accuracy_threat": 16.52173913043478,
+          "per_stage_precision": [
+            0.7776427703523694,
+            0.0,
+            0.6,
+            0.7307692307692307,
+            1.0
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.04477611940298507,
+            0.4318181818181818,
+            0.6666666666666666
+          ],
+          "per_stage_f1": [
+            0.8749145591250854,
+            0.0,
+            0.08333333333333333,
+            0.5428571428571428,
+            0.8
+          ],
+          "macro_f1": 0.46022100706311236,
+          "confusion_matrix": [
+            [
+              640,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              94,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              59,
+              0,
+              3,
+              5,
+              0
+            ],
+            [
+              24,
+              0,
+              1,
+              19,
+              0
+            ],
+            [
+              6,
+              0,
+              1,
+              1,
+              16
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.5958836078643799,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.5102850198745728,
+            "2": 1.4492336511611938,
+            "3": 2.004004955291748,
+            "4": 0.0
+          },
+          "brier_score": 0.08385775238275528,
+          "expected_calibration_error": 0.09041395822764729,
+          "roc_auc": 0.889884797588286,
+          "pr_auc": 0.7296818142643328
+        }
+      }
+    }
+  },
+  {
+    "seed": 7,
+    "metrics": {
+      "GRU, behavior only": {
+        "detector_name": "GRU, behavior only",
+        "detection": {
+          "detection_rate": 66.66666666666666,
+          "early_detection_rate": 62.5,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 2.625,
+          "lead_time_iqr": [
+            1.0,
+            3.25
+          ],
+          "lead_time_distribution": [
+            5,
+            0,
+            3,
+            1,
+            3,
+            1,
+            3,
+            3,
+            2,
+            5,
+            4,
+            3,
+            1,
+            3,
+            1,
+            4
+          ],
+          "user_level_fpr": 13.636363636363635,
+          "alerts_per_normal_user_30d": 0.16761363636363635,
+          "user_level_precision": 40.0,
+          "pre_scenario_alert_rate": 4.166666666666666
+        },
+        "stage": {
+          "daily_stage_accuracy": 75.34766118836916,
+          "daily_stage_accuracy_threat": 17.59656652360515,
+          "per_stage_precision": [
+            0.7449664429530202,
+            0.0,
+            0.8,
+            0.85,
+            1.0
+          ],
+          "per_stage_recall": [
+            0.9946236559139785,
+            0.0,
+            0.11267605633802817,
+            0.3090909090909091,
+            0.6666666666666666
+          ],
+          "per_stage_f1": [
+            0.851880276285495,
+            0.0,
+            0.19753086419753085,
+            0.4533333333333333,
+            0.8
+          ],
+          "macro_f1": 0.4605488947632718,
+          "confusion_matrix": [
+            [
+              555,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              83,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              63,
+              0,
+              8,
+              0,
+              0
+            ],
+            [
+              36,
+              0,
+              2,
+              17,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              0,
+              16
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.8295773267745972,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.4037296772003174,
+            "2": 1.571153163909912,
+            "3": 2.8058230876922607,
+            "4": 0.0
+          },
+          "brier_score": 0.08152954280376434,
+          "expected_calibration_error": 0.08462730451462278,
+          "roc_auc": 0.949265587529976,
+          "pr_auc": 0.7518780697095744
+        }
+      },
+      "Proposed system": {
+        "detector_name": "Proposed system",
+        "detection": {
+          "detection_rate": 58.333333333333336,
+          "early_detection_rate": 54.166666666666664,
+          "lead_time_median": 5.0,
+          "lead_time_mean": 4.857142857142857,
+          "lead_time_iqr": [
+            3.0,
+            6.0
+          ],
+          "lead_time_distribution": [
+            8,
+            7,
+            3,
+            6,
+            6,
+            3,
+            10,
+            4,
+            0,
+            6,
+            3,
+            6,
+            3,
+            3
+          ],
+          "user_level_fpr": 10.795454545454545,
+          "alerts_per_normal_user_30d": 0.13352272727272727,
+          "user_level_precision": 42.42424242424242,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 74.84197218710493,
+          "daily_stage_accuracy_threat": 14.592274678111588,
+          "per_stage_precision": [
+            0.7530364372469636,
+            0.0,
+            0.55,
+            1.0,
+            0.631578947368421
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.15492957746478872,
+            0.2,
+            0.5
+          ],
+          "per_stage_f1": [
+            0.859122401847575,
+            0.0,
+            0.24175824175824176,
+            0.3333333333333333,
+            0.5581395348837209
+          ],
+          "macro_f1": 0.39847070236457416,
+          "confusion_matrix": [
+            [
+              558,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              82,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              56,
+              0,
+              11,
+              0,
+              4
+            ],
+            [
+              34,
+              0,
+              8,
+              11,
+              2
+            ],
+            [
+              11,
+              0,
+              1,
+              0,
+              12
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 2.011274814605713,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.5848013162612915,
+            "2": 1.9812138080596924,
+            "3": 2.6936676502227783,
+            "4": 0.0
+          },
+          "brier_score": 0.09814496338367462,
+          "expected_calibration_error": 0.10289347041680862,
+          "roc_auc": 0.8962529976019183,
+          "pr_auc": 0.6645040884079549
+        }
+      },
+      "Resource-state rule": {
+        "detector_name": "Resource-state rule",
+        "detection": {
+          "detection_rate": 12.5,
+          "early_detection_rate": 8.333333333333332,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 2.3333333333333335,
+          "lead_time_iqr": [
+            1.5,
+            3.5
+          ],
+          "lead_time_distribution": [
+            3,
+            0,
+            4
+          ],
+          "user_level_fpr": 10.227272727272728,
+          "alerts_per_normal_user_30d": 0.05397727272727273,
+          "user_level_precision": 14.285714285714285,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "Isolation Forest": {
+        "detector_name": "Isolation Forest",
+        "detection": {
+          "detection_rate": 4.166666666666666,
+          "early_detection_rate": 4.166666666666666,
+          "lead_time_median": 8.0,
+          "lead_time_mean": 8.0,
+          "lead_time_iqr": [
+            8.0,
+            8.0
+          ],
+          "lead_time_distribution": [
+            8
+          ],
+          "user_level_fpr": 7.386363636363637,
+          "alerts_per_normal_user_30d": 0.03977272727272727,
+          "user_level_precision": 7.142857142857142,
+          "pre_scenario_alert_rate": 4.166666666666666
+        }
+      },
+      "Logistic Regression": {
+        "detector_name": "Logistic Regression",
+        "detection": {
+          "detection_rate": 58.333333333333336,
+          "early_detection_rate": 33.33333333333333,
+          "lead_time_median": 1.0,
+          "lead_time_mean": 1.2857142857142858,
+          "lead_time_iqr": [
+            0.0,
+            2.0
+          ],
+          "lead_time_distribution": [
+            1,
+            2,
+            0,
+            2,
+            0,
+            4,
+            0,
+            0,
+            2,
+            2,
+            0,
+            4,
+            1,
+            0
+          ],
+          "user_level_fpr": 7.386363636363637,
+          "alerts_per_normal_user_30d": 0.03977272727272727,
+          "user_level_precision": 51.85185185185185,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "LSTM": {
+        "detector_name": "LSTM",
+        "detection": {
+          "detection_rate": 91.66666666666666,
+          "early_detection_rate": 87.5,
+          "lead_time_median": 2.0,
+          "lead_time_mean": 3.1818181818181817,
+          "lead_time_iqr": [
+            2.0,
+            5.0
+          ],
+          "lead_time_distribution": [
+            2,
+            7,
+            2,
+            1,
+            2,
+            5,
+            6,
+            1,
+            2,
+            1,
+            4,
+            5,
+            1,
+            2,
+            6,
+            6,
+            4,
+            0,
+            2,
+            5,
+            4,
+            2
+          ],
+          "user_level_fpr": 8.522727272727272,
+          "alerts_per_normal_user_30d": 0.06534090909090909,
+          "user_level_precision": 59.45945945945946,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 73.83059418457648,
+          "daily_stage_accuracy_threat": 11.158798283261802,
+          "per_stage_precision": [
+            0.7903682719546742,
+            0.0,
+            1.0,
+            0.2857142857142857,
+            0.2987012987012987
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.014084507042253521,
+            0.03636363636363636,
+            0.9583333333333334
+          ],
+          "per_stage_f1": [
+            0.8829113924050633,
+            0.0,
+            0.027777777777777776,
+            0.06451612903225806,
+            0.45544554455445546
+          ],
+          "macro_f1": 0.28613016875391095,
+          "confusion_matrix": [
+            [
+              558,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              79,
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              58,
+              0,
+              1,
+              2,
+              10
+            ],
+            [
+              10,
+              0,
+              0,
+              2,
+              43
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              23
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 2.006441593170166,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 2.6404523849487305,
+            "2": 1.8114570379257202,
+            "3": 1.3013687133789062,
+            "4": 0.0
+          },
+          "brier_score": 0.10295208543539047,
+          "expected_calibration_error": 0.10408923148816891,
+          "roc_auc": 0.9699640287769784,
+          "pr_auc": 0.7960052119112367
+        }
+      }
+    }
+  },
+  {
+    "seed": 8,
+    "metrics": {
+      "GRU, behavior only": {
+        "detector_name": "GRU, behavior only",
+        "detection": {
+          "detection_rate": 70.83333333333334,
+          "early_detection_rate": 70.83333333333334,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 3.0,
+          "lead_time_iqr": [
+            2.0,
+            4.0
+          ],
+          "lead_time_distribution": [
+            3,
+            3,
+            3,
+            1,
+            1,
+            6,
+            2,
+            2,
+            1,
+            1,
+            4,
+            2,
+            5,
+            3,
+            5,
+            4,
+            5
+          ],
+          "user_level_fpr": 8.522727272727272,
+          "alerts_per_normal_user_30d": 0.08238636363636363,
+          "user_level_precision": 53.125,
+          "pre_scenario_alert_rate": 4.166666666666666
+        },
+        "stage": {
+          "daily_stage_accuracy": 80.72417465388712,
+          "daily_stage_accuracy_threat": 21.304347826086957,
+          "per_stage_precision": [
+            0.8020361990950227,
+            0.0,
+            0.6666666666666666,
+            0.8484848484848485,
+            1.0
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.02702702702702703,
+            0.5714285714285714,
+            0.7916666666666666
+          ],
+          "per_stage_f1": [
+            0.8901443816698054,
+            0.0,
+            0.05194805194805195,
+            0.6829268292682927,
+            0.8837209302325582
+          ],
+          "macro_f1": 0.5017480386237416,
+          "confusion_matrix": [
+            [
+              709,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              83,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              68,
+              0,
+              2,
+              4,
+              0
+            ],
+            [
+              20,
+              0,
+              1,
+              28,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              1,
+              19
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.6284624338150024,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.5703070163726807,
+            "2": 1.6884751319885254,
+            "3": 1.6363388299942017,
+            "4": 0.0
+          },
+          "brier_score": 0.04826325550675392,
+          "expected_calibration_error": 0.048483692335472686,
+          "roc_auc": 0.9532423882957691,
+          "pr_auc": 0.8097326594583764
+        }
+      },
+      "Proposed system": {
+        "detector_name": "Proposed system",
+        "detection": {
+          "detection_rate": 62.5,
+          "early_detection_rate": 62.5,
+          "lead_time_median": 5.0,
+          "lead_time_mean": 4.8,
+          "lead_time_iqr": [
+            3.0,
+            6.0
+          ],
+          "lead_time_distribution": [
+            5,
+            2,
+            6,
+            2,
+            2,
+            2,
+            6,
+            4,
+            8,
+            4,
+            7,
+            5,
+            6,
+            7,
+            6
+          ],
+          "user_level_fpr": 10.227272727272728,
+          "alerts_per_normal_user_30d": 0.11079545454545454,
+          "user_level_precision": 45.45454545454545,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 81.89563365282216,
+          "daily_stage_accuracy_threat": 26.08695652173913,
+          "per_stage_precision": [
+            0.8196531791907514,
+            0.3333333333333333,
+            0.8461538461538461,
+            0.8,
+            1.0
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.024096385542168676,
+            0.2972972972972973,
+            0.4897959183673469,
+            0.5
+          ],
+          "per_stage_f1": [
+            0.9008894536213469,
+            0.0449438202247191,
+            0.44,
+            0.6075949367088608,
+            0.6666666666666666
+          ],
+          "macro_f1": 0.5320189754443186,
+          "confusion_matrix": [
+            [
+              709,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              81,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              46,
+              3,
+              22,
+              3,
+              0
+            ],
+            [
+              20,
+              1,
+              4,
+              24,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              3,
+              12
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.8073443174362183,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.3982322216033936,
+            "2": 1.8493038415908813,
+            "3": 2.4369635581970215,
+            "4": 0.0
+          },
+          "brier_score": 0.06004943698644638,
+          "expected_calibration_error": 0.05970771045595629,
+          "roc_auc": 0.8884440490312376,
+          "pr_auc": 0.6939541643192857
+        }
+      },
+      "Resource-state rule": {
+        "detector_name": "Resource-state rule",
+        "detection": {
+          "detection_rate": 8.333333333333332,
+          "early_detection_rate": 8.333333333333332,
+          "lead_time_median": 1.5,
+          "lead_time_mean": 1.5,
+          "lead_time_iqr": [
+            1.25,
+            1.75
+          ],
+          "lead_time_distribution": [
+            1,
+            2
+          ],
+          "user_level_fpr": 4.545454545454546,
+          "alerts_per_normal_user_30d": 0.022727272727272728,
+          "user_level_precision": 20.0,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "Isolation Forest": {
+        "detector_name": "Isolation Forest",
+        "detection": {
+          "detection_rate": 12.5,
+          "early_detection_rate": 0.0,
+          "lead_time_median": 0.0,
+          "lead_time_mean": 0.0,
+          "lead_time_iqr": [
+            0.0,
+            0.0
+          ],
+          "lead_time_distribution": [
+            0,
+            0,
+            0
+          ],
+          "user_level_fpr": 6.8181818181818175,
+          "alerts_per_normal_user_30d": 0.03409090909090909,
+          "user_level_precision": 20.0,
+          "pre_scenario_alert_rate": 4.166666666666666
+        }
+      },
+      "Logistic Regression": {
+        "detector_name": "Logistic Regression",
+        "detection": {
+          "detection_rate": 70.83333333333334,
+          "early_detection_rate": 45.83333333333333,
+          "lead_time_median": 1.0,
+          "lead_time_mean": 1.588235294117647,
+          "lead_time_iqr": [
+            0.0,
+            2.0
+          ],
+          "lead_time_distribution": [
+            1,
+            0,
+            2,
+            0,
+            0,
+            2,
+            2,
+            3,
+            0,
+            0,
+            4,
+            0,
+            1,
+            4,
+            1,
+            5,
+            2
+          ],
+          "user_level_fpr": 2.272727272727273,
+          "alerts_per_normal_user_30d": 0.011363636363636364,
+          "user_level_precision": 80.95238095238095,
+          "pre_scenario_alert_rate": 8.333333333333332
+        }
+      },
+      "LSTM": {
+        "detector_name": "LSTM",
+        "detection": {
+          "detection_rate": 83.33333333333334,
+          "early_detection_rate": 66.66666666666666,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 3.25,
+          "lead_time_iqr": [
+            1.0,
+            5.25
+          ],
+          "lead_time_distribution": [
+            6,
+            3,
+            6,
+            3,
+            2,
+            1,
+            0,
+            3,
+            3,
+            4,
+            4,
+            7,
+            0,
+            7,
+            5,
+            0,
+            0,
+            1,
+            6,
+            4
+          ],
+          "user_level_fpr": 9.659090909090908,
+          "alerts_per_normal_user_30d": 0.10227272727272728,
+          "user_level_precision": 54.054054054054056,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 77.63578274760383,
+          "daily_stage_accuracy_threat": 19.565217391304348,
+          "per_stage_precision": [
+            0.8300970873786407,
+            0.0,
+            0.4482758620689655,
+            0.0,
+            0.3333333333333333
+          ],
+          "per_stage_recall": [
+            0.9647390691114246,
+            0.0,
+            0.35135135135135137,
+            0.0,
+            0.7916666666666666
+          ],
+          "per_stage_f1": [
+            0.8923679060665362,
+            0.0,
+            0.3939393939393939,
+            0.0,
+            0.4691358024691358
+          ],
+          "macro_f1": 0.35108862049501316,
+          "confusion_matrix": [
+            [
+              684,
+              0,
+              0,
+              0,
+              25
+            ],
+            [
+              75,
+              0,
+              3,
+              0,
+              5
+            ],
+            [
+              44,
+              0,
+              26,
+              0,
+              4
+            ],
+            [
+              19,
+              0,
+              26,
+              0,
+              4
+            ],
+            [
+              2,
+              0,
+              3,
+              0,
+              19
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 2.009385824203491,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 2.2213714122772217,
+            "2": 1.7102711200714111,
+            "3": 2.102033853530884,
+            "4": 0.0
+          },
+          "brier_score": 0.08699212968349457,
+          "expected_calibration_error": 0.08931622042442663,
+          "roc_auc": 0.9531064650059312,
+          "pr_auc": 0.7372800414616353
+        }
+      }
+    }
+  },
+  {
+    "seed": 9,
+    "metrics": {
+      "GRU, behavior only": {
+        "detector_name": "GRU, behavior only",
+        "detection": {
+          "detection_rate": 50.0,
+          "early_detection_rate": 50.0,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 3.0833333333333335,
+          "lead_time_iqr": [
+            2.0,
+            3.25
+          ],
+          "lead_time_distribution": [
+            1,
+            2,
+            3,
+            3,
+            6,
+            3,
+            3,
+            2,
+            5,
+            4,
+            3,
+            2
+          ],
+          "user_level_fpr": 8.522727272727272,
+          "alerts_per_normal_user_30d": 0.16761363636363635,
+          "user_level_precision": 44.44444444444444,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 75.2439024390244,
+          "daily_stage_accuracy_threat": 11.353711790393014,
+          "per_stage_precision": [
+            0.7490494296577946,
+            0.0,
+            0.8888888888888888,
+            0.6666666666666666,
+            1.0
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.10126582278481013,
+            0.2,
+            0.4166666666666667
+          ],
+          "per_stage_f1": [
+            0.8565217391304348,
+            0.0,
+            0.18181818181818182,
+            0.3076923076923077,
+            0.5882352941176471
+          ],
+          "macro_f1": 0.38685350455171424,
+          "confusion_matrix": [
+            [
+              591,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              86,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              68,
+              0,
+              8,
+              3,
+              0
+            ],
+            [
+              31,
+              0,
+              1,
+              8,
+              0
+            ],
+            [
+              13,
+              0,
+              0,
+              1,
+              10
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.8475385904312134,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 1.8928251266479492,
+            "2": 1.3475266695022583,
+            "3": 2.7376956939697266,
+            "4": 0.0
+          },
+          "brier_score": 0.08554928749799728,
+          "expected_calibration_error": 0.08857835076419954,
+          "roc_auc": 0.8147444751381215,
+          "pr_auc": 0.5946038376413564
+        }
+      },
+      "Proposed system": {
+        "detector_name": "Proposed system",
+        "detection": {
+          "detection_rate": 62.5,
+          "early_detection_rate": 54.166666666666664,
+          "lead_time_median": 4.0,
+          "lead_time_mean": 3.7333333333333334,
+          "lead_time_iqr": [
+            3.0,
+            5.0
+          ],
+          "lead_time_distribution": [
+            0,
+            4,
+            0,
+            6,
+            3,
+            5,
+            5,
+            4,
+            5,
+            2,
+            9,
+            4,
+            3,
+            3,
+            3
+          ],
+          "user_level_fpr": 7.386363636363637,
+          "alerts_per_normal_user_30d": 0.07670454545454546,
+          "user_level_precision": 53.57142857142857,
+          "pre_scenario_alert_rate": 4.166666666666666
+        },
+        "stage": {
+          "daily_stage_accuracy": 75.73170731707317,
+          "daily_stage_accuracy_threat": 13.973799126637553,
+          "per_stage_precision": [
+            0.7649350649350649,
+            0.0,
+            0.35714285714285715,
+            0.5263157894736842,
+            1.0
+          ],
+          "per_stage_recall": [
+            0.9966159052453468,
+            0.0,
+            0.06329113924050633,
+            0.25,
+            0.7083333333333334
+          ],
+          "per_stage_f1": [
+            0.8655400440852314,
+            0.0,
+            0.10752688172043011,
+            0.3389830508474576,
+            0.8292682926829268
+          ],
+          "macro_f1": 0.4282636538672092,
+          "confusion_matrix": [
+            [
+              589,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              84,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              65,
+              0,
+              5,
+              9,
+              0
+            ],
+            [
+              25,
+              0,
+              5,
+              10,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0,
+              17
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.9665577411651611,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 2.181408643722534,
+            "2": 1.7049089670181274,
+            "3": 2.0213847160339355,
+            "4": 0.0
+          },
+          "brier_score": 0.09921544790267944,
+          "expected_calibration_error": 0.09985838995383281,
+          "roc_auc": 0.8375201427255985,
+          "pr_auc": 0.6033645989457688
+        }
+      },
+      "Resource-state rule": {
+        "detector_name": "Resource-state rule",
+        "detection": {
+          "detection_rate": 0.0,
+          "early_detection_rate": 0.0,
+          "lead_time_median": 0.0,
+          "lead_time_mean": 0.0,
+          "lead_time_iqr": [
+            0.0,
+            0.0
+          ],
+          "lead_time_distribution": [],
+          "user_level_fpr": 2.840909090909091,
+          "alerts_per_normal_user_30d": 0.014204545454545454,
+          "user_level_precision": 0.0,
+          "pre_scenario_alert_rate": 4.166666666666666
+        }
+      },
+      "Isolation Forest": {
+        "detector_name": "Isolation Forest",
+        "detection": {
+          "detection_rate": 0.0,
+          "early_detection_rate": 0.0,
+          "lead_time_median": 0.0,
+          "lead_time_mean": 0.0,
+          "lead_time_iqr": [
+            0.0,
+            0.0
+          ],
+          "lead_time_distribution": [],
+          "user_level_fpr": 3.4090909090909087,
+          "alerts_per_normal_user_30d": 0.017045454545454544,
+          "user_level_precision": 0.0,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "Logistic Regression": {
+        "detector_name": "Logistic Regression",
+        "detection": {
+          "detection_rate": 75.0,
+          "early_detection_rate": 54.166666666666664,
+          "lead_time_median": 2.0,
+          "lead_time_mean": 2.0,
+          "lead_time_iqr": [
+            0.25,
+            3.75
+          ],
+          "lead_time_distribution": [
+            1,
+            0,
+            2,
+            0,
+            2,
+            2,
+            5,
+            5,
+            2,
+            4,
+            0,
+            4,
+            0,
+            3,
+            4,
+            1,
+            1,
+            0
+          ],
+          "user_level_fpr": 3.4090909090909087,
+          "alerts_per_normal_user_30d": 0.019886363636363636,
+          "user_level_precision": 75.0,
+          "pre_scenario_alert_rate": 0.0
+        }
+      },
+      "LSTM": {
+        "detector_name": "LSTM",
+        "detection": {
+          "detection_rate": 87.5,
+          "early_detection_rate": 75.0,
+          "lead_time_median": 3.0,
+          "lead_time_mean": 2.857142857142857,
+          "lead_time_iqr": [
+            1.0,
+            4.0
+          ],
+          "lead_time_distribution": [
+            0,
+            3,
+            2,
+            2,
+            3,
+            4,
+            0,
+            3,
+            5,
+            6,
+            5,
+            3,
+            4,
+            7,
+            1,
+            5,
+            1,
+            2,
+            3,
+            1,
+            0
+          ],
+          "user_level_fpr": 3.977272727272727,
+          "alerts_per_normal_user_30d": 0.03409090909090909,
+          "user_level_precision": 75.0,
+          "pre_scenario_alert_rate": 0.0
+        },
+        "stage": {
+          "daily_stage_accuracy": 77.4390243902439,
+          "daily_stage_accuracy_threat": 19.213973799126638,
+          "per_stage_precision": [
+            0.7807133421400264,
+            0.0,
+            0.5365853658536586,
+            0.0,
+            1.0
+          ],
+          "per_stage_recall": [
+            1.0,
+            0.0,
+            0.27848101265822783,
+            0.0,
+            0.9166666666666666
+          ],
+          "per_stage_f1": [
+            0.8768545994065282,
+            0.0,
+            0.36666666666666664,
+            0.0,
+            0.9565217391304348
+          ],
+          "macro_f1": 0.4400086010407259,
+          "confusion_matrix": [
+            [
+              591,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              85,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              57,
+              0,
+              22,
+              0,
+              0
+            ],
+            [
+              22,
+              0,
+              18,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              22
+            ]
+          ],
+          "automaton_violation_rate": 0.0
+        },
+        "forecast": {
+          "time_mae_overall": 1.682063102722168,
+          "time_mae_per_stage": {
+            "0": 0.0,
+            "1": 2.160123825073242,
+            "2": 1.1603610515594482,
+            "3": 1.6845943927764893,
+            "4": 0.0
+          },
+          "brier_score": 0.07996203005313873,
+          "expected_calibration_error": 0.08493492470645322,
+          "roc_auc": 0.9578585405156538,
+          "pr_auc": 0.7426739361095018
+        }
+      }
+    }
+  }
+]
