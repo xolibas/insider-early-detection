@@ -87,8 +87,9 @@ def run_seed(seed: int):
                  pauc10=float(np.trapezoid(curve[:N10], FPR_GRID[:N10]) / 0.1),
                  curve=curve.tolist())
         if name in NETWORK:
-            e.update(stage_acc_threat=m.stage.daily_stage_accuracy_threat,
-                     time_mae=m.forecast.time_mae_overall, roc_auc=m.forecast.roc_auc)
+            e.update(stage_acc_threat=m.stage.daily_stage_accuracy_threat if m.stage else None,
+                     time_mae=m.forecast.time_mae_overall if m.forecast else None,
+                     roc_auc=m.forecast.roc_auc if m.forecast else None)
         out[name] = e
     return dict(seed=seed, gate=gate, variants=out)
 
@@ -127,7 +128,8 @@ def table(R):
                  f"{pm(V(n,'edr_fpr5'))} | {pm(V(n,'edr_fpr10'))} | {pm(V(n,'pauc10'))} | {np.median(lt):.1f} |")
     N = ["| Network variant | Stage accuracy, threat days, % | Time MAE, days | ROC AUC of P_u(t) |", "|---|---|---|---|"]
     for n in NETWORK:
-        N.append(f"| {n} | {pm(V(n,'stage_acc_threat'))} | {pm(V(n,'time_mae'),2)} | {pm(V(n,'roc_auc'),3)} |")
+        f = lambda k, d: pm(V(n, k), d) if all(r["variants"][n].get(k) is not None for r in R) else "–"
+        N.append(f"| {n} | {f('stage_acc_threat', 1)} | {f('time_mae', 2)} | {f('roc_auc', 3)} |")
     return L, N
 
 
@@ -189,7 +191,7 @@ def cmd_main(out):
     (out / "REPORT.md").write_text(txt)
     # metrics.json
     M = {n: {k: dict(mean=float(np.mean(V(n, k))), std=float(np.std(V(n, k), ddof=1)))
-             for k in R[0]["variants"][n] if k not in ("lead_times", "curve")} for n in ORDER}
+             for k in R[0]["variants"][n] if k not in ("lead_times", "curve") and R[0]["variants"][n][k] is not None} for n in ORDER}
     json.dump(dict(seeds=[r["seed"] for r in R], gate=dict(normal=pm([r['gate']['normal'] for r in R], 2),
               insider=pm([r['gate']['insider'] for r in R], 2)), variants=M), open(out / "metrics.json", "w"), indent=1)
     json.dump({r["seed"]: {n: {k: v for k, v in r["variants"][n].items() if k != "curve"} for n in ORDER} for r in R},
