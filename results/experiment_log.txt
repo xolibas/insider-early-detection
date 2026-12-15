@@ -1,0 +1,100 @@
+Output directory: /Users/xolibas/Projects/PhD/insider-early-detection/results
+Python 3.15.3, PyTorch 2.15.0
+Running experiment with 10 seeds (5 workers)
+/Users/xolibas/Projects/PhD/insider-early-detection/.venv/lib/python3.15/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+/Users/xolibas/Projects/PhD/insider-early-detection/.venv/lib/python3.15/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+/Users/xolibas/Projects/PhD/insider-early-detection/.venv/lib/python3.15/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+/Users/xolibas/Projects/PhD/insider-early-detection/.venv/lib/python3.15/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+/Users/xolibas/Projects/PhD/insider-early-detection/.venv/lib/python3.15/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Seed 0: early=0.0% lead=0.0d
+Seed 1: early=50.0% lead=1.0d
+Seed 2: early=0.0% lead=0.0d
+Seed 3: early=33.3% lead=5.0d
+Seed 4: early=25.0% lead=4.0d
+/Users/xolibas/Projects/PhD/insider-early-detection/.venv/lib/python3.15/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+/Users/xolibas/Projects/PhD/insider-early-detection/.venv/lib/python3.15/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+/Users/xolibas/Projects/PhD/insider-early-detection/.venv/lib/python3.15/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+/Users/xolibas/Projects/PhD/insider-early-detection/.venv/lib/python3.15/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+/Users/xolibas/Projects/PhD/insider-early-detection/.venv/lib/python3.15/site-packages/sklearn/ensemble/_base.py:174: UserWarning: Loky-backed parallel loops cannot be called in a multiprocessing, setting n_jobs=1
+  n_jobs = min(effective_n_jobs(n_jobs), n_estimators)
+Seed 5: early=66.7% lead=2.0d
+Seed 6: early=41.7% lead=3.0d
+Seed 7: early=50.0% lead=1.0d
+Seed 8: early=25.0% lead=0.0d
+Seed 9: early=16.7% lead=1.0d
+Saved early_warnings_example.json (1 insiders)
+
+Main experiment: 530.7s
+
+Computing statistics...
+Saved /Users/xolibas/Projects/PhD/insider-early-detection/results/metrics.json
+Saved /Users/xolibas/Projects/PhD/insider-early-detection/results/metrics_per_seed.json
+Saved table2.csv, fig3.png, fig_baselines.png
+Saved /Users/xolibas/Projects/PhD/insider-early-detection/results/REPORT.md
+
+============================================================
+FINAL RESULTS SUMMARY
+============================================================
+
+DLP rule:
+  Detection rate: 92.5 +/- 8.7%
+  Early detection: 0.0 +/- 0.0%
+  Median lead time: 0.0 days
+  User-level FPR (eval half): 0.9 +/- 0.6%
+
+Daily anomaly score:
+  Detection rate: 10.8 +/- 9.2%
+  Early detection: 0.8 +/- 2.5%
+  Median lead time: 0.0 days
+  User-level FPR (eval half): 5.3 +/- 2.5%
+
+Rule-based automaton:
+  Detection rate: 14.2 +/- 11.8%
+  Early detection: 0.0 +/- 0.0%
+  Median lead time: 0.0 days
+  User-level FPR (eval half): 5.5 +/- 2.3%
+
+GRU, behavior only:
+  Detection rate: 43.3 +/- 16.6%
+  Early detection: 39.2 +/- 14.9%
+  Median lead time: 2.0 days
+  User-level FPR (eval half): 9.5 +/- 3.1%
+
+Proposed system:
+  Detection rate: 46.7 +/- 28.7%
+  Early detection: 30.8 +/- 20.8%
+  Median lead time: 2.0 days
+  User-level FPR (eval half): 7.2 +/- 3.2%
+
+Resource-state rule:
+  Detection rate: 5.0 +/- 8.5%
+  Early detection: 5.0 +/- 8.5%
+  Median lead time: 1.5 days
+  User-level FPR (eval half): 5.3 +/- 1.7%
+
+Isolation Forest:
+  Detection rate: 8.3 +/- 8.3%
+  Early detection: 1.7 +/- 3.3%
+  Median lead time: 0.0 days
+  User-level FPR (eval half): 6.3 +/- 2.4%
+
+Logistic Regression:
+  Detection rate: 57.5 +/- 20.9%
+  Early detection: 37.5 +/- 13.0%
+  Median lead time: 1.0 days
+  User-level FPR (eval half): 4.3 +/- 2.3%
+
+LSTM:
+  Detection rate: 47.5 +/- 24.2%
+  Early detection: 40.8 +/- 21.2%
+  Median lead time: 3.0 days
+  User-level FPR (eval half): 7.6 +/- 3.2%

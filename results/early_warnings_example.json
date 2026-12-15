@@ -1,0 +1,40 @@
+{
+  "description": "Early-warning tuples I_u(t) = <q_hat, P, t_hat, R', X_u> (formula 15) of the proposed system, seed 0: the first 3 detected test insiders (by user id), all alerts between t_start and t_e. Indicators are numbered 1..5 = [off-hour logons, new resources, copies, archives, transfers].",
+  "seed": 0,
+  "insiders": [
+    {
+      "user": 195,
+      "t_start": 52,
+      "t_e": 60,
+      "first_alert_day": 60,
+      "lead_time_days": 0,
+      "early_warnings": [
+        {
+          "user": 195,
+          "day": 60,
+          "stage": 4,
+          "stage_name": "exfiltration",
+          "P": 0.03287695348262787,
+          "t_hat_days": 0.6280047297477722,
+          "resources_at_risk": [
+            90,
+            163,
+            1173,
+            1218,
+            1671
+          ],
+          "resources_at_risk_confidentiality": {
+            "90": 0.8,
+            "163": 0.8,
+            "1173": 0.8,
+            "1218": 0.8,
+            "1671": 0.8
+          },
+          "triggered_indicators": [
+            5
+          ]
+        }
+      ]
+    }
+  ]
+}
