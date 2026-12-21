@@ -541,7 +541,9 @@ def aggregate_user_resource_state(
     window_start: int = 0
 ) -> np.ndarray:
     """
-    Compute y_u(t): componentwise maximum of y_r(t) over resources accessed by user u.
+    Compute y_u(t) in the "per_resource" mode: componentwise maximum of y_r(t) over
+    resources accessed by user u. (The simulator also has a "user_counts" mode: max c,
+    max deg, then the user's own copy/archive/permission counts; not implemented here.)
 
     From formula (10): y_u(t) is the componentwise maximum of the states y_r(t)
     over the resources accessed by the user.

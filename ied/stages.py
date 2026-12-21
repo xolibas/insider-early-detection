@@ -31,7 +31,9 @@ from .model import (
 # y_r(t) = (c(r), deg_G(r), d(r,t), v(r,t), g(r,t))
 N_RESOURCE_STATE_FEATURES = 5  # c(r), deg, d, v, g
 
-# y_u(t) is the componentwise max over accessed resources, same 5 components
+# y_u(t) has 5 components. Mode "per_resource": componentwise max of y_r(t) over accessed
+# resources. Mode "user_counts": max c, max deg, then the user's own copy/archive/permission
+# counts (scaled).
 N_USER_RESOURCE_FEATURES = 5
 
 
@@ -46,8 +48,12 @@ class GRUStageEstimator(nn.Module):
     h_u(t) = GRU(h_u(t-1), o_u(t), y_u(t))
 
     where h_u(t) is the hidden state vector of user u at time t,
-    h_u(0) = 0, GRU is the update function, and y_u(t) is the
-    componentwise maximum of resource states accessed by the user.
+    h_u(0) = 0, GRU is the update function, and y_u(t) is the user's
+    resource state, which has two modes (SimulationConfig.resource_state_mode):
+    - "per_resource": componentwise maximum of y_r(t) over the resources
+      accessed by the user;
+    - "user_counts": max c(r), max deg(r) over accessed resources, then the
+      user's own copy/archive/permission counts (fixed scaling).
 
     Implementation detail: the cell input is the 15-dimensional vector
     [o_u(t), z_u(t)/5, y_u(t)] (binary indicators, scaled z-scores, resource state).

@@ -90,7 +90,8 @@ class SimulationConfig:
 
     # Resource state y_u(t) fed to the models:
     # "per_resource" - componentwise max of y_r(t) over accessed resources, (4) and (10)
-    # "user_counts"  - user's own copy/archive/permission counts (ablation only)
+    # "user_counts"  - max c, max deg, then the user's own copy/archive/permission counts
+    #                  (the variant used in the paper)
     resource_state_mode: str = "per_resource"
 
     # Normalisation of y_r(t):
@@ -678,7 +679,7 @@ def compute_features_from_events(
 
     This implements the data flow:
     events -> graph G_t per window -> y_r(t) per resource (4) -> y_u(t) = componentwise
-    max over accessed resources (10); events -> features (5, 6) -> observations (7).
+    max over accessed resources ("per_resource") or user action counts ("user_counts") (10); events -> features (5, 6) -> observations (7).
 
     Resource-state normalisation (mean/std of every component of y over all resources
     and profile-period days) is computed on the training half only: y_r(t) is built from
