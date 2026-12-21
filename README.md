@@ -36,7 +36,7 @@ timestamps, not measured). Adjust `--workers` to your machine.
 Figure 3 is made by `paper/fig/fig3.py` from a `per_seed.json`:
 
 ```bash
-python paper/fig/fig3.py results/main_v6/per_seed.json fig3.png
+python paper/fig/fig3.py results/confirm_30_59/per_seed.json fig3.png
 ```
 
 ## Tests

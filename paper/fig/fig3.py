@@ -1,14 +1,14 @@
-import json, sys, matplotlib
+import json, matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 from scipy import stats
-D = json.load(open(sys.argv[1] if len(sys.argv) > 1 else '../exp/diag_per_seed.json'))
-OUT = sys.argv[2] if len(sys.argv) > 2 else 'fig3.png'
+import sys
+D = json.load(open(sys.argv[1] if len(sys.argv) > 1 else 'results/confirm_30_59/per_seed.json'))
 def v(name, m='edr_fpr5'): return np.array([s['variants'][name][m] for s in D])
 def ci(a): return stats.t.ppf(0.975, len(a)-1) * a.std(ddof=1) / np.sqrt(len(a))
 groups = [("GRU,\nbehavior only", None, "GRU, behavior only"),
-          ("Proposed\nsystem", "Proposed: P only", "Proposed: P + gate"),
+          ("Proposed\nsystem", "Proposed user_counts: P only", "Proposed user_counts: P + gate"),
           ("LSTM", "LSTM: P only", "LSTM: P + gate"),
           ("Logistic\nregression", "LR: P only", "LR: P + gate")]
 plt.rcParams.update({'font.family': 'serif', 'font.serif': ['Times New Roman', 'Liberation Serif', 'DejaVu Serif'],
@@ -31,6 +31,6 @@ ax.set_ylabel('Detected before exfiltration, %', fontsize=7); ax.set_ylim(0, 65)
 ax.yaxis.grid(True, lw=0.4, color='#BBBBBB'); ax.set_axisbelow(True)
 for s in ('top', 'right'): ax.spines[s].set_visible(False)
 ax.legend(loc='lower center', bbox_to_anchor=(0.5, 1.0), fontsize=6.5, frameon=False, ncol=2, handlelength=1.6, columnspacing=1.2)
-fig.tight_layout(pad=0.2); fig.savefig(OUT, dpi=600)
+fig.tight_layout(pad=0.2); fig.savefig(sys.argv[2] if len(sys.argv) > 2 else 'fig3.png', dpi=600)
 for lab, a, b in groups:
     print(lab.replace('\n',' '), *(f"{v(x).mean():.1f}" for x in (a, b) if x))
