@@ -39,6 +39,18 @@ Figure 3 is made by `paper/fig/fig3.py` from a `per_seed.json`:
 python paper/fig/fig3.py results/confirm_30_59/per_seed.json fig3.png
 ```
 
+## System of the paper and reproducibility
+
+The system of the paper is the `Proposed user_counts` variant: resource-state mode
+`user_counts` with gate (14). The LSTM, logistic regression and Isolation Forest baselines
+receive the per-resource y_u(t).
+
+Network training is not bit-for-bit reproducible across platforms and PyTorch versions.
+An independent reproduction of seeds 30-59 on Linux is in `results/reproduction_linux/`
+(see `INDEPENDENT_AUDIT.md`). Simulation, gate rates and the rule-based and DLP detectors
+reproduce exactly; the networks differ by up to 4.7 points. H3 (gate (14) improves every
+network) is reproduced. H1 (user counts > per-resource) is not: +3.3 pAUC-10, p = 0.22.
+
 ## Tests
 
 ```bash
