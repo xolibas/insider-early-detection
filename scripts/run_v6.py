@@ -9,7 +9,7 @@ Usage:
 """
 from __future__ import annotations
 
-import argparse, copy, dataclasses, json, sys
+import argparse, copy, dataclasses, functools, json, sys
 from multiprocessing import Pool
 from pathlib import Path
 
@@ -33,9 +33,12 @@ ORDER = [
 NETWORK = [v for v in ORDER if v.startswith(("GRU", "Proposed", "LSTM", "LR"))]
 
 
-def run_seed(seed: int):
+def run_seed(seed: int, deterministic: bool = False):
     import torch
     torch.set_num_threads(1)
+    if deterministic:
+        from ied import determinism
+        determinism.enable(True)
     from ied.simulate import generate_simulation, SimulationConfig
     from ied import detectors as D
     from ied.evaluate import evaluate_detector
@@ -249,12 +252,14 @@ if __name__ == "__main__":
     ap.add_argument("--seeds", type=int, nargs=2, default=[0, 30])
     ap.add_argument("--out", required=True)
     ap.add_argument("--workers", type=int, default=10)
+    ap.add_argument("--deterministic", action="store_true",
+                    help="deterministic torch algorithms and fixed seeds (default off; existing results were made without it)")
     a = ap.parse_args()
     out = Path(a.out); out = out if out.is_absolute() else ROOT / out
     out.mkdir(parents=True, exist_ok=True)
     if a.cmd == "run":
         with Pool(a.workers) as p:
-            res = p.map(run_seed, range(*a.seeds), chunksize=1)
+            res = p.map(functools.partial(run_seed, deterministic=a.deterministic), range(*a.seeds), chunksize=1)
         json.dump(res, open(out / "per_seed.json", "w"))
     elif a.cmd == "main":
         cmd_main(out)

@@ -112,3 +112,28 @@ class TestReproducibility:
         r2 = t2 @ w2
 
         torch.testing.assert_close(r1, r2)
+
+
+class TestDeterministicFlag:
+    def test_deterministic_mode_identical_scores(self):
+        """With deterministic mode on, two runs of one seed give identical scores."""
+        from ied import determinism
+        from ied.detectors import proposed_system_detector, lstm_detector
+
+        config = SimulationConfig(n_users=30, n_insiders=4, n_resources=100,
+                                  n_days=30, profile_period=10)
+        seed = 7
+        sim = generate_simulation(config, seed)
+        users = np.arange(config.n_users)
+        np.random.default_rng(seed).shuffle(users)
+        kw = dict(train_users=users[:15], test_users=users[15:], seed=seed,
+                  device="cpu", verbose=False)
+        determinism.enable(True)
+        try:
+            for det in (proposed_system_detector, lstm_detector):
+                a = det(sim, **kw)
+                b = det(sim, **kw)
+                np.testing.assert_array_equal(a.scores, b.scores)
+                np.testing.assert_array_equal(a.exfil_probs, b.exfil_probs)
+        finally:
+            determinism.enable(False)

@@ -42,6 +42,7 @@ from .stages import (
     estimate_mean_times_to_exfil,
     N_USER_RESOURCE_FEATURES,
 )
+from .determinism import seed_all
 from .simulate import SimulationResult
 
 
@@ -262,8 +263,7 @@ def train_gru_detector(
     """
     import time
 
-    torch.manual_seed(seed)
-    np.random.seed(seed)
+    seed_all(seed)
 
     O = sim.observations[train_users]  # (n_train, n_days, m)
     Z = sim.z_scores[train_users]
@@ -779,8 +779,7 @@ def train_lstm_detector(
     """Train LSTM stage estimator (same loss and optimiser as the GRU)."""
     import time
 
-    torch.manual_seed(seed)
-    np.random.seed(seed)
+    seed_all(seed)
 
     O = sim.observations[train_users]
     Z = sim.z_scores[train_users]
